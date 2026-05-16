@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <meta name="description" content="A beautiful and fast Sudoku solver powered by a C backend algorithm.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="container glass-panel">
+        <header>
+            <h1>Sudoku Master</h1>
+            <p>Configure your puzzle and let the C algorithm solve it in milliseconds.</p>
+        </header>
+
+        <main>
+            <div id="sudoku-board" class="board">
+                <!-- Grid will be generated via JavaScript -->
+            </div>
+
+            <div class="controls">
+                <button id="solve-btn" class="btn primary">Solve</button>
+                <button id="clear-btn" class="btn secondary">Clear</button>
+            </div>
+
+            <div id="status-message" class="status"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
